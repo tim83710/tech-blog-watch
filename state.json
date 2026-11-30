@@ -3492,11 +3492,12 @@
     "https://www.thoughtworks.com/insights/blog/machine-learning-and-ai/refactoring_the_engine_an_incremental_path_to_AI_assisted_delivery": "2026-11-28T03:56:35.007194+00:00"
   },
   "last_pulse": {
-    "date": "2026-11-28",
+    "date": "2026-11-30",
     "points": [
-      "英國央行發布金融穩定報告，警告 AI 產業日益複雜且不透明的融資結構，包括超大規模業者發債及 AI 公司間的相互融資，可能將衝擊擴散至更廣泛的金融體系，形成系統性風險。同時，亞洲投資銀行因過去兩年對 AI 新創的激進融資，正面臨 AI 相關債務的估值修正與貸款重組壓力，凸顯 AI 投資市場的潛在波動性。",
-      "Google Cloud 推出 Gemini Distillation Service，允許企業將大型 Gemini 模型壓縮成更小、更高效的客製化版本，在保持核心效能的同時顯著降低推論成本與延遲，為企業級 AI 應用提供更經濟實惠的部署方案。",
-      "印度 AI 使命 (IndiaAI Mission) 發表 Chariot-1 系列基礎模型，包含 110 億參數的混合專家 (MoE) 語言模型與支援 10 種印度語言的文字轉語音 (TTS) 模型，透過 IndicShift 等創新技術提升運算效率與多語言處理能力，展現印度在本土 AI 研發的實質進展。"
+      "Google DeepMind 首席 Koray Kavukcuoglu 表示，AI 自我改進 (AI self-improvement) 在 Gemini 模型的快速進展中扮演了關鍵角色，這項技術突破加劇了 Google 與 OpenAI、Anthropic 等領先實驗室之間的競爭，預示著 AI 模型開發方式的根本性轉變。",
+      "Amazon 執行長 Andy Jassy 於 11 月 17 日表示，Amazon 的 AI 業務成長速度是早期 AWS 的 440 倍，三年內年化營收已突破 250 億美元，且 AI 服務的運算能力需求已預訂至 2029 年，這顯示 AI 基礎設施投資正以前所未有的速度擴張，並將大幅影響市場格局與資本支出。",
+      "超過 110 名個人使用者在 48 小時內，利用個人電腦上的 AI 代理 (AI agents) 和開源平台 Lean 4 驗證器，共同解決了 909 道以上先前未解的數學問題，這項去中心化的努力突顯了 AI 工具在複雜問題解決方面的日益普及和強大能力，將先進 AI 應用推向機構實驗室之外的更廣泛群體。",
+      "Meta 已在英國推出其 Muse AI 代理，該代理能協助用戶進行購物等任務，並已與 Marks & Spencer、Currys 等多家英國零售商合作，但英國監管機構正密切關注其隱私保護和消費者責任問題，尤其是在 AI 代理出錯時的責任歸屬，這標誌著消費級 AI 代理在金融交易落地時面臨的市場與法規挑戰。"
     ]
   },
   "github_repos": {
@@ -4159,21 +4160,22 @@
       "repo": "mvanhorn/last30days-skill",
       "last_featured": "2026-11-27",
       "summary": "支援多種 Agent 框架的搜尋技能元件，能跨社群平台與預測市場彙整最新話題情報"
+    },
+    "p-e-w/heretic": {
+      "repo": "p-e-w/heretic",
+      "last_featured": "2026-11-30",
+      "summary": "免微調訓練即可即時修改 LLM 行為與解除審查限制的開源工具"
+    },
+    "google-antigravity/antigravity-cli": {
+      "repo": "google-antigravity/antigravity-cli",
+      "last_featured": "2026-11-30",
+      "summary": "專為終端機與遠端 SSH 環境設計的 Google Antigravity AI 開發代理 CLI"
     }
   },
-  "last_run_date": "2026-11-28",
+  "last_run_date": "2026-11-30",
   "github_shown": {
-    "pbakaus/impeccable": "2026-10-30",
     "thedotmack/claude-mem": "2026-11-02",
-    "openai/math": "2026-10-28",
     "agricidaniel/claude-seo": "2026-11-04",
-    "multica-ai/andrej-karpathy-skills": "2026-10-28",
-    "tauricresearch/tradingagents": "2026-10-28",
-    "graphify-labs/graphify": "2026-10-28",
-    "zagitta/gpu-unlock": "2026-10-30",
-    "notaroomba/keybytes": "2026-10-30",
-    "microsoft/pylance-release": "2026-10-30",
-    "jetbrains/thinkrail": "2026-10-30",
     "guregodevo/memdoor": "2026-11-02",
     "kevinraymond/florilegium": "2026-11-02",
     "herdrdev/herdr-app": "2026-11-02",
@@ -4225,7 +4227,10 @@
     "zed-industries/gpui": "2026-11-25",
     "lsernau/grh-lean": "2026-11-27",
     "google-research/google-research": "2026-11-27",
-    "n8n-io/nod": "2026-11-27"
+    "n8n-io/nod": "2026-11-27",
+    "p-e-w/heretic": "2026-11-30",
+    "google-antigravity/antigravity-cli": "2026-11-30",
+    "intel/intel-one-mono": "2026-11-30"
   },
   "youtube_seen": {
     "lsWynLSM95g": {
