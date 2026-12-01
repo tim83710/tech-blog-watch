@@ -3489,15 +3489,30 @@
     "https://huggingface.co/blog/training-swarms": "2026-11-27T04:22:52.096968+00:00",
     "https://www.thoughtworks.com/insights/articles/building-what-matters-with-marty-cagan": "2026-11-27T04:22:52.096968+00:00",
     "https://huggingface.co/blog/video-trainium3": "2026-11-28T03:56:35.007194+00:00",
-    "https://www.thoughtworks.com/insights/blog/machine-learning-and-ai/refactoring_the_engine_an_incremental_path_to_AI_assisted_delivery": "2026-11-28T03:56:35.007194+00:00"
+    "https://www.thoughtworks.com/insights/blog/machine-learning-and-ai/refactoring_the_engine_an_incremental_path_to_AI_assisted_delivery": "2026-11-28T03:56:35.007194+00:00",
+    "https://www.databricks.com/blog/databricks-wins-five-2026-aws-partner-year-awards": "2026-12-01T11:17:18.596108+00:00",
+    "https://www.databricks.com/blog/databricks-ventures-invests-empirical-security-bring-exploitation-prediction-security": "2026-12-01T11:17:18.596108+00:00",
+    "https://www.databricks.com/blog/retention-context-trust-turning-observability-data-business-impact": "2026-12-01T11:17:18.596108+00:00",
+    "https://www.databricks.com/blog/diagnosing-serverless-job-performance-practitioners-guide-query-performance-insights": "2026-12-01T11:17:18.596108+00:00",
+    "https://openai.com/business/customer-stories/netomi-2026": "2026-12-01T11:17:18.596108+00:00",
+    "https://openai.com/index/people-must-remain-in-control-of-the-future": "2026-12-01T11:17:18.596108+00:00",
+    "https://openai.com/business/customer-stories/smart-biz-it-dots": "2026-12-01T11:17:18.596108+00:00",
+    "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents": "2026-12-01T11:17:18.596108+00:00",
+    "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal": "2026-12-01T11:17:18.596108+00:00",
+    "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026": "2026-12-01T11:17:18.596108+00:00",
+    "https://huggingface.co/blog/allenai/olmicro": "2026-12-01T11:17:18.596108+00:00",
+    "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models": "2026-12-01T11:17:18.596108+00:00",
+    "https://huggingface.co/blog/nvidia/autofa": "2026-12-01T11:17:18.596108+00:00",
+    "https://huggingface.co/blog/Arm/edge-ai-in-wonderland": "2026-12-01T11:17:18.596108+00:00",
+    "https://www.thoughtworks.com/insights/blog/careers-at-thoughtworks/the-pms-second-brain-how-to-cut-through-the-ai-noise-and-lead-with-context": "2026-12-01T11:17:18.596108+00:00"
   },
   "last_pulse": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "points": [
-      "Google DeepMind 首席 Koray Kavukcuoglu 表示，AI 自我改進 (AI self-improvement) 在 Gemini 模型的快速進展中扮演了關鍵角色，這項技術突破加劇了 Google 與 OpenAI、Anthropic 等領先實驗室之間的競爭，預示著 AI 模型開發方式的根本性轉變。",
-      "Amazon 執行長 Andy Jassy 於 11 月 17 日表示，Amazon 的 AI 業務成長速度是早期 AWS 的 440 倍，三年內年化營收已突破 250 億美元，且 AI 服務的運算能力需求已預訂至 2029 年，這顯示 AI 基礎設施投資正以前所未有的速度擴張，並將大幅影響市場格局與資本支出。",
-      "超過 110 名個人使用者在 48 小時內，利用個人電腦上的 AI 代理 (AI agents) 和開源平台 Lean 4 驗證器，共同解決了 909 道以上先前未解的數學問題，這項去中心化的努力突顯了 AI 工具在複雜問題解決方面的日益普及和強大能力，將先進 AI 應用推向機構實驗室之外的更廣泛群體。",
-      "Meta 已在英國推出其 Muse AI 代理，該代理能協助用戶進行購物等任務，並已與 Marks & Spencer、Currys 等多家英國零售商合作，但英國監管機構正密切關注其隱私保護和消費者責任問題，尤其是在 AI 代理出錯時的責任歸屬，這標誌著消費級 AI 代理在金融交易落地時面臨的市場與法規挑戰。"
+      "Amazon Web Services (AWS) 推出 Quick Docs、Quick Sheets 和 Quick Slides 等 AI 原生生產力應用程式，直接挑戰微軟 Office 和 Google Workspace，這些工具強調人與 AI 代理 (AI agents) 的協作，代理能自動更新資訊、留下評論並追蹤修改，預示著企業生產力軟體市場的重大競爭格局變化。",
+      "AI 模型架構出現「循環式變壓器」(looped transformers) 的新趨勢，透過重複利用模型層級 (recurrent depth) 進行訓練，能讓模型在不增加參數量的基礎上，達到與更大模型相媲美的性能，例如 Thinking Machines 的 Inkling 2 Mini 實現了可在筆記型電腦上運行的 Sonnet 5.5 級能力，大幅提升訓練與推論效率，並降低部署成本。",
+      "一個名為「Left to Solve」的 AI 平台在 48 小時內，透過全球 AI 代理的協作，成功解決了超過 2,400 道數學難題，其中包含多項懸賞問題，這項去中心化的努力顯示 AI 在複雜數學問題解決上的能力大幅躍進，並將先進 AI 應用推向更廣泛的群體。",
+      "對沖基金經理 Leopold Aschenbrenner 透露，其基金運用 AI 模型 Claude 進行研究、軟體開發及數百個 AI 代理系統，使分析師的工作效率提升了 2 到 3 倍，這具體展現了 AI 在金融業落地後，對營運效率和人力配置帶來的顯著影響。"
     ]
   },
   "github_repos": {
@@ -4172,7 +4187,7 @@
       "summary": "專為終端機與遠端 SSH 環境設計的 Google Antigravity AI 開發代理 CLI"
     }
   },
-  "last_run_date": "2026-11-30",
+  "last_run_date": "2026-12-01",
   "github_shown": {
     "thedotmack/claude-mem": "2026-11-02",
     "agricidaniel/claude-seo": "2026-11-04",
