@@ -3504,7 +3504,26 @@
     "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models": "2026-12-01T11:17:18.596108+00:00",
     "https://huggingface.co/blog/nvidia/autofa": "2026-12-01T11:17:18.596108+00:00",
     "https://huggingface.co/blog/Arm/edge-ai-in-wonderland": "2026-12-01T11:17:18.596108+00:00",
-    "https://www.thoughtworks.com/insights/blog/careers-at-thoughtworks/the-pms-second-brain-how-to-cut-through-the-ai-noise-and-lead-with-context": "2026-12-01T11:17:18.596108+00:00"
+    "https://www.thoughtworks.com/insights/blog/careers-at-thoughtworks/the-pms-second-brain-how-to-cut-through-the-ai-noise-and-lead-with-context": "2026-12-01T11:17:18.596108+00:00",
+    "https://www.databricks.com/blog/scaling-oncology-data-extraction-databricks": "2026-12-02T17:47:17.740442+00:00",
+    "https://www.databricks.com/blog/cellcentric-gets-more-teams-building-dashboards-databricks-aibi": "2026-12-02T17:47:17.740442+00:00",
+    "https://www.databricks.com/blog/make-your-agents-experts-databricks-marketplace-skills": "2026-12-02T17:47:17.740442+00:00",
+    "https://www.databricks.com/blog/aurasell-runs-millisecond-ai-sales-agents-lakehousert": "2026-12-02T17:47:17.740442+00:00",
+    "https://www.databricks.com/blog/securing-coding-agents-with-openshell-and-databricks-lakewatch": "2026-12-02T17:47:17.740442+00:00",
+    "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt": "2026-12-02T17:47:17.740442+00:00",
+    "https://openai.com/index/openai-aws-reinvent-2026": "2026-12-02T17:47:17.740442+00:00",
+    "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx": "2026-12-02T17:47:17.740442+00:00",
+    "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx": "2026-12-02T17:47:17.740442+00:00",
+    "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents": "2026-12-02T17:47:17.740442+00:00",
+    "https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks": "2026-12-02T17:47:17.740442+00:00",
+    "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture": "2026-12-02T17:47:17.740442+00:00",
+    "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research": "2026-12-02T17:47:17.740442+00:00",
+    "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity": "2026-12-02T17:47:17.740442+00:00",
+    "https://huggingface.co/blog/allenai/molmoweb2": "2026-12-02T17:47:17.740442+00:00",
+    "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual": "2026-12-02T17:47:17.740442+00:00",
+    "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra": "2026-12-02T17:47:17.740442+00:00",
+    "https://www.thoughtworks.com/insights/blog/technology-strategy/human-in-the-loop-is-not-enough-securing-ai-native-systems": "2026-12-02T17:47:17.740442+00:00",
+    "https://www.thoughtworks.com/insights/blog/security/anthropic-cryptography-papers-breakthrough-panic": "2026-12-02T17:47:17.740442+00:00"
   },
   "last_pulse": {
     "date": "2026-12-01",
@@ -4187,7 +4206,7 @@
       "summary": "專為終端機與遠端 SSH 環境設計的 Google Antigravity AI 開發代理 CLI"
     }
   },
-  "last_run_date": "2026-12-01",
+  "last_run_date": "2026-12-03",
   "github_shown": {
     "thedotmack/claude-mem": "2026-11-02",
     "agricidaniel/claude-seo": "2026-11-04",
@@ -4248,27 +4267,6 @@
     "intel/intel-one-mono": "2026-11-30"
   },
   "youtube_seen": {
-    "lsWynLSM95g": {
-      "video_id": "lsWynLSM95g",
-      "channel": "Sequoia Capital (Training Data)",
-      "title": "\"It'll take humanity a decade to absorb AI\" | Databricks CEO Ali Ghodsi",
-      "featured": "2026-10-01",
-      "headline": "Databricks 執行長 Ali Ghodsi 剖析企業導入 AI 的現實壁壘與組織轉型時程。"
-    },
-    "TCpRwJBQvW0": {
-      "video_id": "TCpRwJBQvW0",
-      "channel": "No Priors",
-      "title": "Re-Founding Incumbents for the AI Era with Sequence Holdings Co-Founder and CEO Michael Lee",
-      "featured": "2026-10-01",
-      "headline": "Sequence Holdings 執行長 Michael Lee 與 Sarah Guo 探討透過 AI 改造傳統巨頭企業的控股與併購策略。"
-    },
-    "_mi3alkqy4s": {
-      "video_id": "_mi3alkqy4s",
-      "channel": "AI Engineer",
-      "title": "The Death of the Code Review: What the Data Actually Says — Laurie Voss, Arize AI",
-      "featured": "2026-10-01",
-      "headline": "Arize AI 開發者關係負責人 Laurie Voss 引述數據指出，AI agent 雖然大幅增加產出的程式碼量，卻使人工 Code Review 成為新瓶頸。"
-    },
     "bGph8GwB3Sk": {
       "video_id": "bGph8GwB3Sk",
       "channel": "Sequoia Capital (Training Data)",
@@ -4324,6 +4322,27 @@
       "title": "Superintelligence Needs the Physical World with CEO and Co-Founder of Arda Bob McGrew",
       "featured": "2026-11-26",
       "headline": "前 OpenAI 研究長 Bob McGrew 探討超人工智慧為何受限於實體世界，並拆解技術自我改善衝頂（hard takeoff）的論點。"
+    },
+    "RxhG9QCs7bI": {
+      "video_id": "RxhG9QCs7bI",
+      "channel": "Latent Space",
+      "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
+      "featured": "2026-12-03",
+      "headline": "Google DeepMind 的 Melvin Johnson 與 Omar Sanseviero 分享 Gemini 4 如何訓練具備實際軟體工程能力的 Agent。"
+    },
+    "CPFzXqnxIfk": {
+      "video_id": "CPFzXqnxIfk",
+      "channel": "AI Engineer",
+      "title": "Scaling Enterprise AI: Platform Challenges Beyond MCP — Utkarsh Shrivastava, Netflix",
+      "featured": "2026-12-03",
+      "headline": "Netflix 的 Utkarsh Shrivastava 分享將 Agent 應用推廣至上萬名員工時面臨的平台架構挑戰。"
+    },
+    "TbKkN1cesTo": {
+      "video_id": "TbKkN1cesTo",
+      "channel": "Dwarkesh Patel",
+      "title": "An honest conversation about what's happening in AI",
+      "featured": "2026-12-03",
+      "headline": "Ege Erdil 與 Daniel Kokotajlo 深入探討 2029 年前出現超人類 AI 與智慧爆炸的可能性。"
     }
   }
 }
