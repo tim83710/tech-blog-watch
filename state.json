@@ -3523,7 +3523,27 @@
     "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual": "2026-12-02T17:47:17.740442+00:00",
     "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra": "2026-12-02T17:47:17.740442+00:00",
     "https://www.thoughtworks.com/insights/blog/technology-strategy/human-in-the-loop-is-not-enough-securing-ai-native-systems": "2026-12-02T17:47:17.740442+00:00",
-    "https://www.thoughtworks.com/insights/blog/security/anthropic-cryptography-papers-breakthrough-panic": "2026-12-02T17:47:17.740442+00:00"
+    "https://www.thoughtworks.com/insights/blog/security/anthropic-cryptography-papers-breakthrough-panic": "2026-12-02T17:47:17.740442+00:00",
+    "https://www.databricks.com/blog/beyond-semantic-model-composable-metrics-ai-agents": "2026-12-03T21:57:03.999732+00:00",
+    "https://www.databricks.com/blog/build-end-end-ml-workflows-genie-code": "2026-12-03T21:57:03.999732+00:00",
+    "https://www.databricks.com/blog/how-openalex-went-week-long-batches-daily-releases-databricks": "2026-12-03T21:57:03.999732+00:00",
+    "https://www.databricks.com/blog/efficient-column-updates-add-and-update-columns-10x-faster": "2026-12-03T21:57:03.999732+00:00",
+    "https://www.databricks.com/blog/one-attempt-isnt-enough-letting-coding-agents-try-again-changes-leaderboard": "2026-12-03T21:57:03.999732+00:00",
+    "https://www.databricks.com/blog/incremental-rewind-spark-declarative-pipelines": "2026-12-03T21:57:03.999732+00:00",
+    "https://openai.com/index/how-we-measure-alignment": "2026-12-03T21:57:03.999732+00:00",
+    "https://openai.com/business/customer-stories/intuit": "2026-12-03T21:57:03.999732+00:00",
+    "https://openai.com/business/customer-stories/pillsbury": "2026-12-03T21:57:03.999732+00:00",
+    "https://openai.com/index/the-demand-for-frontier-intelligence": "2026-12-03T21:57:03.999732+00:00",
+    "https://openai.com/business/customer-stories/leave-a-nest": "2026-12-03T21:57:03.999732+00:00",
+    "https://openai.com/index/expanding-our-salesforce-partnership": "2026-12-03T21:57:03.999732+00:00",
+    "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile": "2026-12-03T21:57:03.999732+00:00",
+    "https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery": "2026-12-03T21:57:03.999732+00:00",
+    "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo": "2026-12-03T21:57:03.999732+00:00",
+    "https://developer.nvidia.com/blog/boost-protein-expression-and-predict-variant-effects-with-codonfm-5b": "2026-12-03T21:57:03.999732+00:00",
+    "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers": "2026-12-03T21:57:03.999732+00:00",
+    "https://huggingface.co/blog/allenai/molmo3": "2026-12-03T21:57:03.999732+00:00",
+    "https://huggingface.co/blog/qvac/visionpsy2-blog": "2026-12-03T21:57:03.999732+00:00",
+    "https://huggingface.co/blog/voice-code-bench": "2026-12-03T21:57:03.999732+00:00"
   },
   "last_pulse": {
     "date": "2026-12-01",
@@ -4206,7 +4226,7 @@
       "summary": "專為終端機與遠端 SSH 環境設計的 Google Antigravity AI 開發代理 CLI"
     }
   },
-  "last_run_date": "2026-12-03",
+  "last_run_date": "2026-12-04",
   "github_shown": {
     "thedotmack/claude-mem": "2026-11-02",
     "agricidaniel/claude-seo": "2026-11-04",
