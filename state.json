@@ -3543,7 +3543,27 @@
     "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers": "2026-12-03T21:57:03.999732+00:00",
     "https://huggingface.co/blog/allenai/molmo3": "2026-12-03T21:57:03.999732+00:00",
     "https://huggingface.co/blog/qvac/visionpsy2-blog": "2026-12-03T21:57:03.999732+00:00",
-    "https://huggingface.co/blog/voice-code-bench": "2026-12-03T21:57:03.999732+00:00"
+    "https://huggingface.co/blog/voice-code-bench": "2026-12-03T21:57:03.999732+00:00",
+    "https://www.databricks.com/blog/fair-and-adaptive-admission-control-multi-tenant-systems": "2026-12-05T03:45:02.400776+00:00",
+    "https://www.databricks.com/blog/how-read-unity-catalog-iceberg-tables-gcp": "2026-12-05T03:45:02.400776+00:00",
+    "https://www.databricks.com/blog/how-partners-use-lakebase-postgres-branching-azure-databricks": "2026-12-05T03:45:02.400776+00:00",
+    "https://www.databricks.com/blog/reaching-right-tool-practitioners-guide-ad-tech-data-collaboration": "2026-12-05T03:45:02.400776+00:00",
+    "https://openai.com/index/expanding-ai-access-california-government": "2026-12-05T03:45:02.400776+00:00",
+    "https://openai.com/business/customer-stories/sierra-internal-ai-codex": "2026-12-05T03:45:02.400776+00:00",
+    "https://openai.com/index/joint-statement-post-quantum-cryptography": "2026-12-05T03:45:02.400776+00:00",
+    "https://openai.com/business/customer-stories/godaddy": "2026-12-05T03:45:02.400776+00:00",
+    "https://openai.com/business/customer-stories/momentic": "2026-12-05T03:45:02.400776+00:00",
+    "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models": "2026-12-05T03:45:02.400776+00:00",
+    "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization": "2026-12-05T03:45:02.400776+00:00",
+    "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales": "2026-12-05T03:45:02.400776+00:00",
+    "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model": "2026-12-05T03:45:02.400776+00:00",
+    "https://huggingface.co/blog/qwen4": "2026-12-05T03:45:02.400776+00:00",
+    "https://www.thoughtworks.com/insights/blog/careers-at-thoughtworks/i-used-to-organize-xconf-then-i-took-the-stage-to-talk-about-ai": "2026-12-05T03:45:02.400776+00:00",
+    "https://www.thoughtworks.com/insights/blog/careers-at-thoughtworks/from-ecuador-to-india-katherines-journey-as-a-twu-trainer": "2026-12-05T03:45:02.400776+00:00",
+    "https://www.thoughtworks.com/insights/blog/careers-at-thoughtworks/a-career-without-a-script": "2026-12-05T03:45:02.400776+00:00",
+    "https://www.thoughtworks.com/insights/articles/judgment-checkpoints": "2026-12-05T03:45:02.400776+00:00",
+    "https://www.thoughtworks.com/insights/blog/generative-ai/when-will-the-best-model-stop-being-the-best-": "2026-12-05T03:45:02.400776+00:00",
+    "https://www.thoughtworks.com/insights/blog/machine-learning-and-ai/strategic-capability-ownership": "2026-12-05T03:45:02.400776+00:00"
   },
   "last_pulse": {
     "date": "2026-12-01",
@@ -4226,7 +4246,7 @@
       "summary": "專為終端機與遠端 SSH 環境設計的 Google Antigravity AI 開發代理 CLI"
     }
   },
-  "last_run_date": "2026-12-04",
+  "last_run_date": "2026-12-05",
   "github_shown": {
     "thedotmack/claude-mem": "2026-11-02",
     "agricidaniel/claude-seo": "2026-11-04",
