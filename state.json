@@ -3563,7 +3563,8 @@
     "https://www.thoughtworks.com/insights/blog/careers-at-thoughtworks/a-career-without-a-script": "2026-12-05T03:45:02.400776+00:00",
     "https://www.thoughtworks.com/insights/articles/judgment-checkpoints": "2026-12-05T03:45:02.400776+00:00",
     "https://www.thoughtworks.com/insights/blog/generative-ai/when-will-the-best-model-stop-being-the-best-": "2026-12-05T03:45:02.400776+00:00",
-    "https://www.thoughtworks.com/insights/blog/machine-learning-and-ai/strategic-capability-ownership": "2026-12-05T03:45:02.400776+00:00"
+    "https://www.thoughtworks.com/insights/blog/machine-learning-and-ai/strategic-capability-ownership": "2026-12-05T03:45:02.400776+00:00",
+    "https://openai.com/index/joint-statement-recent-advances-cryptography": "2026-12-07T03:33:13.158976+00:00"
   },
   "last_pulse": {
     "date": "2026-12-01",
@@ -4042,8 +4043,8 @@
     },
     "stablyai/orca": {
       "repo": "stablyai/orca",
-      "last_featured": "2026-10-26",
-      "summary": "支援多個 AI Coding Agent 在獨立 Git Worktree 中平行運作與比對的協調工具"
+      "last_featured": "2026-12-07",
+      "summary": "支援多個 AI Coding Agent 在獨立 Worktree 中平行運作的協調工具。"
     },
     "anomalyco/opencode": {
       "repo": "anomalyco/opencode",
@@ -4244,22 +4245,25 @@
       "repo": "google-antigravity/antigravity-cli",
       "last_featured": "2026-11-30",
       "summary": "專為終端機與遠端 SSH 環境設計的 Google Antigravity AI 開發代理 CLI"
+    },
+    "quixiai/nvdriver": {
+      "repo": "QuixiAI/nvdriver",
+      "last_featured": "2026-12-07",
+      "summary": "以 Rust 開發的乾淨室開源 Linux GPU 驅動程式，可完全替換 NVIDIA 官方專有驅動。"
+    },
+    "minimax-ai/minimax-m4": {
+      "repo": "MiniMax-AI/MiniMax-M4",
+      "last_featured": "2026-12-07",
+      "summary": "擁有 2.74 兆總參數與 100 萬 Token 上下文視窗的開源多模態 MoE 模型。"
+    },
+    "anthropics/formal-math": {
+      "repo": "anthropics/formal-math",
+      "last_featured": "2026-12-07",
+      "summary": "Anthropic 開源的 Lean 4 形式化數學證明庫，收錄由 AI 輔助說明的數學與計算理論定理。"
     }
   },
-  "last_run_date": "2026-12-05",
+  "last_run_date": "2026-12-07",
   "github_shown": {
-    "thedotmack/claude-mem": "2026-11-02",
-    "agricidaniel/claude-seo": "2026-11-04",
-    "guregodevo/memdoor": "2026-11-02",
-    "kevinraymond/florilegium": "2026-11-02",
-    "herdrdev/herdr-app": "2026-11-02",
-    "chris124567/cfsolve": "2026-11-02",
-    "dbreunig/nesformer": "2026-11-02",
-    "obra/superpowers": "2026-11-02",
-    "postmanlabs/postman-app-support": "2026-11-04",
-    "jiafeimiao-k-cat/discimagestudio": "2026-11-04",
-    "ivankovic/omnidiff": "2026-11-04",
-    "pingdotgg/t3code": "2026-11-04",
     "nvidia/auto-ontology": "2026-11-09",
     "anthropics/claude-code": "2026-11-09",
     "ppmpreetham/bui": "2026-11-09",
@@ -4304,7 +4308,17 @@
     "n8n-io/nod": "2026-11-27",
     "p-e-w/heretic": "2026-11-30",
     "google-antigravity/antigravity-cli": "2026-11-30",
-    "intel/intel-one-mono": "2026-11-30"
+    "intel/intel-one-mono": "2026-11-30",
+    "anthropics/formal-math": "2026-12-07",
+    "quixiai/nvdriver": "2026-12-07",
+    "openssh/openssh-portable": "2026-12-07",
+    "minimax-ai/minimax-m4": "2026-12-07",
+    "pihedy/laravel-cobol": "2026-12-07",
+    "weavon/weavon": "2026-12-07",
+    "tinygo-org/tinygo": "2026-12-07",
+    "voltagent/awesome-design-md": "2026-12-07",
+    "zhouxiaoka/autoclip": "2026-12-07",
+    "stablyai/orca": "2026-12-07"
   },
   "youtube_seen": {
     "bGph8GwB3Sk": {
