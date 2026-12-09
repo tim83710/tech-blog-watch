@@ -3569,7 +3569,21 @@
     "https://www.databricks.com/blog/how-verana-health-accelerated-clinical-research-and-patient-treatments-databricks-genie": "2026-12-08T07:50:06.230717+00:00",
     "https://www.databricks.com/blog/ltap-action-lakebase-postgres-now-supports-real-time-analytics-live-operational-data": "2026-12-08T07:50:06.230717+00:00",
     "https://huggingface.co/blog/ssh-post-quantum": "2026-12-08T07:50:06.230717+00:00",
-    "https://huggingface.co/blog/harness-adapters-for-all": "2026-12-08T07:50:06.230717+00:00"
+    "https://huggingface.co/blog/harness-adapters-for-all": "2026-12-08T07:50:06.230717+00:00",
+    "https://www.databricks.com/blog/spark-now-best-engine-batch-and-real-time-processing": "2026-12-09T06:58:24.595742+00:00",
+    "https://www.databricks.com/blog/databricks-expands-middle-east-presence-new-office-uae": "2026-12-09T06:58:24.595742+00:00",
+    "https://www.databricks.com/blog/sql-supply-chain-scanner-gets-sequel": "2026-12-09T06:58:24.595742+00:00",
+    "https://www.databricks.com/blog/your-next-growth-channel-bring-your-app-databricks-marketplace": "2026-12-09T06:58:24.595742+00:00",
+    "https://openai.com/index/vulnerability-response-with-ai": "2026-12-09T06:58:24.595742+00:00",
+    "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex": "2026-12-09T06:58:24.595742+00:00",
+    "https://openai.com/index/millennium-expands-openai-access": "2026-12-09T06:58:24.595742+00:00",
+    "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation": "2026-12-09T06:58:24.595742+00:00",
+    "https://developer.nvidia.com/blog/reduce-reference-bias-and-improve-splice-junction-detection-with-nvidia-parabricks-and-deepsap": "2026-12-09T06:58:24.595742+00:00",
+    "https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency": "2026-12-09T06:58:24.595742+00:00",
+    "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell": "2026-12-09T06:58:24.595742+00:00",
+    "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo": "2026-12-09T06:58:24.595742+00:00",
+    "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images": "2026-12-09T06:58:24.595742+00:00",
+    "https://huggingface.co/blog/allenai/specter3": "2026-12-09T06:58:24.595742+00:00"
   },
   "last_pulse": {
     "date": "2026-12-01",
@@ -4265,9 +4279,24 @@
       "repo": "anthropics/formal-math",
       "last_featured": "2026-12-07",
       "summary": "Anthropic 開源的 Lean 4 形式化數學證明庫，收錄由 AI 輔助說明的數學與計算理論定理。"
+    },
+    "laravel/go": {
+      "repo": "laravel/go",
+      "last_featured": "2026-12-09",
+      "summary": "將 Laravel 全棧開發體驗導入 Go 語言的 Web 框架"
+    },
+    "jesdga95/basalt": {
+      "repo": "jesdga95/basalt",
+      "last_featured": "2026-12-09",
+      "summary": "專為 NVIDIA Blackwell 架構優化的本地 LLM 推理引擎"
+    },
+    "andrewyng/openworker": {
+      "repo": "andrewyng/openworker",
+      "last_featured": "2026-12-09",
+      "summary": "支援跨工具自動化的 AI Agent 桌面應用與開發者 Harness SDK"
     }
   },
-  "last_run_date": "2026-12-08",
+  "last_run_date": "2026-12-09",
   "github_shown": {
     "nvidia/auto-ontology": "2026-11-09",
     "anthropics/claude-code": "2026-11-09",
@@ -4323,7 +4352,11 @@
     "tinygo-org/tinygo": "2026-12-07",
     "voltagent/awesome-design-md": "2026-12-07",
     "zhouxiaoka/autoclip": "2026-12-07",
-    "stablyai/orca": "2026-12-07"
+    "stablyai/orca": "2026-12-07",
+    "freecad/freecad": "2026-12-09",
+    "laravel/go": "2026-12-09",
+    "jesdga95/basalt": "2026-12-09",
+    "andrewyng/openworker": "2026-12-09"
   },
   "youtube_seen": {
     "bGph8GwB3Sk": {
