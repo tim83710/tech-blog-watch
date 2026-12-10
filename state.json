@@ -3583,7 +3583,19 @@
     "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell": "2026-12-09T06:58:24.595742+00:00",
     "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo": "2026-12-09T06:58:24.595742+00:00",
     "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images": "2026-12-09T06:58:24.595742+00:00",
-    "https://huggingface.co/blog/allenai/specter3": "2026-12-09T06:58:24.595742+00:00"
+    "https://huggingface.co/blog/allenai/specter3": "2026-12-09T06:58:24.595742+00:00",
+    "https://www.databricks.com/blog/running-real-time-analytics-directly-postgres-storage": "2026-12-10T10:38:14.586326+00:00",
+    "https://www.databricks.com/blog/rows-and-columns-one-lake-choosing-between-lakebase-postgres-and-lakehouse": "2026-12-10T10:38:14.586326+00:00",
+    "https://www.databricks.com/blog/how-we-cut-our-coding-agent-costs-50-production-unity-gateway-smart-router": "2026-12-10T10:38:14.586326+00:00",
+    "https://openai.com/index/violence-interventions-in-chatgpt": "2026-12-10T10:38:14.586326+00:00",
+    "https://openai.com/index/mazda-openai-automotive-design-astra": "2026-12-10T10:38:14.586326+00:00",
+    "https://openai.com/index/how-much-water-and-electricity-does-ai-use": "2026-12-10T10:38:14.586326+00:00",
+    "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics": "2026-12-10T10:38:14.586326+00:00",
+    "https://huggingface.co/blog/qvac/transcribepsy2": "2026-12-10T10:38:14.586326+00:00",
+    "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx": "2026-12-10T10:38:14.586326+00:00",
+    "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up": "2026-12-10T10:38:14.586326+00:00",
+    "https://huggingface.co/blog/recall-eval": "2026-12-10T10:38:14.586326+00:00",
+    "https://thinkingmachines.ai/news/tinker-serving": "2026-12-10T10:38:14.586326+00:00"
   },
   "last_pulse": {
     "date": "2026-12-01",
@@ -4296,7 +4308,7 @@
       "summary": "支援跨工具自動化的 AI Agent 桌面應用與開發者 Harness SDK"
     }
   },
-  "last_run_date": "2026-12-09",
+  "last_run_date": "2026-12-10",
   "github_shown": {
     "nvidia/auto-ontology": "2026-11-09",
     "anthropics/claude-code": "2026-11-09",
