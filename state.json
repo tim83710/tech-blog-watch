@@ -3595,7 +3595,27 @@
     "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx": "2026-12-10T10:38:14.586326+00:00",
     "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up": "2026-12-10T10:38:14.586326+00:00",
     "https://huggingface.co/blog/recall-eval": "2026-12-10T10:38:14.586326+00:00",
-    "https://thinkingmachines.ai/news/tinker-serving": "2026-12-10T10:38:14.586326+00:00"
+    "https://thinkingmachines.ai/news/tinker-serving": "2026-12-10T10:38:14.586326+00:00",
+    "https://www.databricks.com/blog/genie-for-financial-services": "2026-12-11T11:45:50.173017+00:00",
+    "https://www.databricks.com/blog/turn-usage-signals-answers-computer-devrev-genie-one": "2026-12-11T11:45:50.173017+00:00",
+    "https://www.databricks.com/blog/power-genie-agents-snomed-ct-and-other-industry-ontologies": "2026-12-11T11:45:50.173017+00:00",
+    "https://www.databricks.com/blog/genie-code-cli-generally-available-local-coding-agent-data-and-ai": "2026-12-11T11:45:50.173017+00:00",
+    "https://www.databricks.com/blog/surface-and-govern-cloud-secrets-unity-catalog": "2026-12-11T11:45:50.173017+00:00",
+    "https://openai.com/index/investing-in-san-francisco-housing": "2026-12-11T11:45:50.173017+00:00",
+    "https://openai.com/index/honoring-human-rights-defenders": "2026-12-11T11:45:50.173017+00:00",
+    "https://openai.com/policies/au-privacy-information": "2026-12-11T11:45:50.173017+00:00",
+    "https://openai.com/index/reconstructing-molecular-structures-with-ai": "2026-12-11T11:45:50.173017+00:00",
+    "https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix": "2026-12-11T11:45:50.173017+00:00",
+    "https://developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe": "2026-12-11T11:45:50.173017+00:00",
+    "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio": "2026-12-11T11:45:50.173017+00:00",
+    "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell": "2026-12-11T11:45:50.173017+00:00",
+    "https://huggingface.co/blog/hf-s3ream": "2026-12-11T11:45:50.173017+00:00",
+    "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models": "2026-12-11T11:45:50.173017+00:00",
+    "https://huggingface.co/blog/allenai/google-cloud-neurips": "2026-12-11T11:45:50.173017+00:00",
+    "https://huggingface.co/blog/phonon-15-languages": "2026-12-11T11:45:50.173017+00:00",
+    "https://huggingface.co/blog/color-speech": "2026-12-11T11:45:50.173017+00:00",
+    "https://huggingface.co/blog/evaleval-eu-ai-office": "2026-12-11T11:45:50.173017+00:00",
+    "https://www.thoughtworks.com/insights/blog/generative-ai/the-death-of-natural-selection-in-software--why-saying-no-is-you": "2026-12-11T11:45:50.173017+00:00"
   },
   "last_pulse": {
     "date": "2026-12-01",
@@ -4306,19 +4326,31 @@
       "repo": "andrewyng/openworker",
       "last_featured": "2026-12-09",
       "summary": "支援跨工具自動化的 AI Agent 桌面應用與開發者 Harness SDK"
+    },
+    "google/anneal": {
+      "repo": "google/anneal",
+      "last_featured": "2026-12-11",
+      "summary": "基於 Lean 4 的 Rust 程式碼形式化驗證工具"
+    },
+    "tiann/idroid": {
+      "repo": "tiann/iDroid",
+      "last_featured": "2026-12-11",
+      "summary": "無需 Root 與刷機即可在 Android 上原生執行未修改 iOS 的應用程式"
+    },
+    "magnitudedev/magnitude": {
+      "repo": "magnitudedev/magnitude",
+      "last_featured": "2026-12-11",
+      "summary": "將大模型跨 GPU、RAM 與 SSD 分散載入執行的開源推理引擎"
+    },
+    "thesysdev/openui": {
+      "repo": "thesysdev/openui",
+      "last_featured": "2026-12-11",
+      "summary": "針對生成式 UI 設計的跨框架開放標準與串流語言"
     }
   },
-  "last_run_date": "2026-12-10",
+  "last_run_date": "2026-12-11",
   "github_shown": {
-    "nvidia/auto-ontology": "2026-11-09",
-    "anthropics/claude-code": "2026-11-09",
-    "ppmpreetham/bui": "2026-11-09",
-    "privsec-dev/banking-apps-compat-report": "2026-11-09",
-    "saragordic/window-sweaters": "2026-11-09",
-    "max-sixty/worktrunk": "2026-11-09",
     "anthropics/skills": "2026-11-16",
-    "donchitos/claude-code-game-studios": "2026-11-09",
-    "milind-soni/openmausbot": "2026-11-09",
     "thisisme6598/gemini_files": "2026-11-11",
     "synchopate/llama-modchip": "2026-11-11",
     "vercel-labs/agent-desktop": "2026-11-11",
@@ -4368,7 +4400,13 @@
     "freecad/freecad": "2026-12-09",
     "laravel/go": "2026-12-09",
     "jesdga95/basalt": "2026-12-09",
-    "andrewyng/openworker": "2026-12-09"
+    "andrewyng/openworker": "2026-12-09",
+    "google/anneal": "2026-12-11",
+    "qwenlm/qwen-svg": "2026-12-11",
+    "tiann/idroid": "2026-12-11",
+    "magnitudedev/magnitude": "2026-12-11",
+    "thesysdev/openui": "2026-12-11",
+    "niko1221/strata": "2026-12-11"
   },
   "youtube_seen": {
     "bGph8GwB3Sk": {
