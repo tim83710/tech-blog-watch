@@ -3615,7 +3615,20 @@
     "https://huggingface.co/blog/phonon-15-languages": "2026-12-11T11:45:50.173017+00:00",
     "https://huggingface.co/blog/color-speech": "2026-12-11T11:45:50.173017+00:00",
     "https://huggingface.co/blog/evaleval-eu-ai-office": "2026-12-11T11:45:50.173017+00:00",
-    "https://www.thoughtworks.com/insights/blog/generative-ai/the-death-of-natural-selection-in-software--why-saying-no-is-you": "2026-12-11T11:45:50.173017+00:00"
+    "https://www.thoughtworks.com/insights/blog/generative-ai/the-death-of-natural-selection-in-software--why-saying-no-is-you": "2026-12-11T11:45:50.173017+00:00",
+    "https://www.databricks.com/blog/how-traackr-built-ai-native-creator-marketing-databricks": "2026-12-12T11:58:03.743502+00:00",
+    "https://www.databricks.com/blog/bosch-and-databricks-shaping-intelligent-manufacturing-value-chain": "2026-12-12T11:58:03.743502+00:00",
+    "https://www.databricks.com/blog/instructed-retriever-2-frontier-quality-search-across-enterprise-data": "2026-12-12T11:58:03.743502+00:00",
+    "https://openai.com/index/introducing-gpt-6-3-astra": "2026-12-12T11:58:03.743502+00:00",
+    "https://openai.com/business/customer-stories/mozilla-firefox-security": "2026-12-12T11:58:03.743502+00:00",
+    "https://developers.openai.com/blog/evaluating-gpt-live-with-audio-understanding": "2026-12-12T11:58:03.743502+00:00",
+    "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron": "2026-12-12T11:58:03.743502+00:00",
+    "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings": "2026-12-12T11:58:03.743502+00:00",
+    "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion": "2026-12-12T11:58:03.743502+00:00",
+    "https://huggingface.co/blog/training-swarms-part-2": "2026-12-12T11:58:03.743502+00:00",
+    "https://thinkingmachines.ai/news/inkling-2-mini-base": "2026-12-12T11:58:03.743502+00:00",
+    "https://www.thoughtworks.com/insights/blog/technology-strategy/x-act-relevant-search-a-tool-for-understanding-technical-maturity": "2026-12-12T11:58:03.743502+00:00",
+    "https://www.thoughtworks.com/insights/blog/generative-ai/from-calling-tools-to-writing-scripts--mcp-code-mode-over-an-sdk": "2026-12-12T11:58:03.743502+00:00"
   },
   "last_pulse": {
     "date": "2026-12-01",
@@ -4348,7 +4361,7 @@
       "summary": "針對生成式 UI 設計的跨框架開放標準與串流語言"
     }
   },
-  "last_run_date": "2026-12-11",
+  "last_run_date": "2026-12-12",
   "github_shown": {
     "anthropics/skills": "2026-11-16",
     "thisisme6598/gemini_files": "2026-11-11",
