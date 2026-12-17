@@ -3630,7 +3630,27 @@
     "https://www.thoughtworks.com/insights/blog/technology-strategy/x-act-relevant-search-a-tool-for-understanding-technical-maturity": "2026-12-12T11:58:03.743502+00:00",
     "https://www.thoughtworks.com/insights/blog/generative-ai/from-calling-tools-to-writing-scripts--mcp-code-mode-over-an-sdk": "2026-12-12T11:58:03.743502+00:00",
     "https://www.databricks.com/blog/placerai-goes-real-time-databricks": "2026-12-14T10:09:04.032953+00:00",
-    "https://www.thoughtworks.com/insights/articles/beyond-copilots-what-it-takes-to-run-agents-across-the-enterprise": "2026-12-14T10:09:04.032953+00:00"
+    "https://www.thoughtworks.com/insights/articles/beyond-copilots-what-it-takes-to-run-agents-across-the-enterprise": "2026-12-14T10:09:04.032953+00:00",
+    "https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai": "2026-12-17T02:51:02.340141+00:00",
+    "https://www.databricks.com/blog/just-in-time-audiences-iterable-databricks-customerlake": "2026-12-17T02:51:02.340141+00:00",
+    "https://www.databricks.com/blog/introducing-ontology-manager-control-plane-your-enterprise-ontology": "2026-12-17T02:51:02.340141+00:00",
+    "https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine": "2026-12-17T02:51:02.340141+00:00",
+    "https://www.databricks.com/blog/how-eos-built-ai-agent-field-service": "2026-12-17T02:51:02.340141+00:00",
+    "https://www.databricks.com/blog/building-self-improving-agents-issue-detection-powered-mlflow": "2026-12-17T02:51:02.340141+00:00",
+    "https://openai.com/business/customer-stories/deutsche-telekom-iaw": "2026-12-17T02:51:02.340141+00:00",
+    "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": "2026-12-17T02:51:02.340141+00:00",
+    "https://openai.com/index/dynamic-weird-machine-programming": "2026-12-17T02:51:02.340141+00:00",
+    "https://openai.com/index/the-judgement-bubble": "2026-12-17T02:51:02.340141+00:00",
+    "https://openai.com/index/enterprise-ai-in-2027": "2026-12-17T02:51:02.340141+00:00",
+    "https://openai.com/business/customer-stories/meesho-code-review-codex": "2026-12-17T02:51:02.340141+00:00",
+    "https://developers.openai.com/blog/building-afterlight-with-astra": "2026-12-17T02:51:02.340141+00:00",
+    "https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance": "2026-12-17T02:51:02.340141+00:00",
+    "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills": "2026-12-17T02:51:02.340141+00:00",
+    "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson": "2026-12-17T02:51:02.340141+00:00",
+    "https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry": "2026-12-17T02:51:02.340141+00:00",
+    "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents": "2026-12-17T02:51:02.340141+00:00",
+    "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin": "2026-12-17T02:51:02.340141+00:00",
+    "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks": "2026-12-17T02:51:02.340141+00:00"
   },
   "last_pulse": {
     "date": "2026-12-01",
@@ -4363,7 +4383,7 @@
       "summary": "針對生成式 UI 設計的跨框架開放標準與串流語言"
     }
   },
-  "last_run_date": "2026-12-14",
+  "last_run_date": "2026-12-17",
   "github_shown": {
     "anthropics/skills": "2026-11-16",
     "thisisme6598/gemini_files": "2026-11-11",
@@ -4424,13 +4444,6 @@
     "niko1221/strata": "2026-12-11"
   },
   "youtube_seen": {
-    "bGph8GwB3Sk": {
-      "video_id": "bGph8GwB3Sk",
-      "channel": "Sequoia Capital (Training Data)",
-      "title": "Google's AI Infrastructure Chief, Amin Vahdat, on the Physics & Economics of Frontier AI",
-      "featured": "2026-10-08",
-      "headline": "Google AI 基礎設施總管 Amin Vahdat 解析前沿 AI 的物理與經濟學，以及 TPU 設計與規模化叢集的營運挑戰。"
-    },
     "qhIabMKHJlA": {
       "video_id": "qhIabMKHJlA",
       "channel": "Sequoia Capital (Training Data)",
@@ -4500,6 +4513,27 @@
       "title": "An honest conversation about what's happening in AI",
       "featured": "2026-12-03",
       "headline": "Ege Erdil 與 Daniel Kokotajlo 深入探討 2029 年前出現超人類 AI 與智慧爆炸的可能性。"
+    },
+    "K-7ml6dpVJo": {
+      "video_id": "K-7ml6dpVJo",
+      "channel": "No Priors",
+      "title": "How Devin Hit $1.3B in 2 Years: Cognition CEO Scott Wu on Agentic AI",
+      "featured": "2026-12-17",
+      "headline": "Cognition 執行長 Scott Wu 談 Devin 如何在兩年達到 13 億美元營收與企業 AI 布局。"
+    },
+    "bQp756z71R0": {
+      "video_id": "bQp756z71R0",
+      "channel": "AI Engineer",
+      "title": "Our Agents Shipped 6,000 PRs. Now They Build Features — Alex Lebedev, PostHog",
+      "featured": "2026-12-17",
+      "headline": "PostHog 的 Alex Lebedev 分享團隊如何運用 Agent 發送超過 6,000 個 PR 並進一步自主開發功能。"
+    },
+    "65RiSOu0ZX0": {
+      "video_id": "65RiSOu0ZX0",
+      "channel": "LangChain",
+      "title": "raven-1: A Model for Evaluating Agent Trajectories",
+      "featured": "2026-12-17",
+      "headline": "LangChain 聯合創辦人 Ankush Gola 介紹專門評估 Agent 軌跡的模型 raven-1。"
     }
   }
 }
