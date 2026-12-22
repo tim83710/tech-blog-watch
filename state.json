@@ -3670,7 +3670,27 @@
     "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay": "2026-12-21T01:37:37.335915+00:00",
     "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx": "2026-12-21T01:37:37.335915+00:00",
     "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk": "2026-12-21T01:37:37.335915+00:00",
-    "https://research.google/blog/mathematical-proof-discovery-with-gemini": "2026-12-21T01:37:37.335915+00:00"
+    "https://research.google/blog/mathematical-proof-discovery-with-gemini": "2026-12-21T01:37:37.335915+00:00",
+    "https://www.databricks.com/blog/insights-powered-diagnostics": "2026-12-22T03:42:50.796705+00:00",
+    "https://www.databricks.com/blog/ai-insurance-underwriting-built-your-own-data": "2026-12-22T03:42:50.796705+00:00",
+    "https://www.databricks.com/blog/multi-ai-databricks-2026-models-and-how-choose": "2026-12-22T03:42:50.796705+00:00",
+    "https://www.databricks.com/blog/production-ml-agentic-era-2026-review": "2026-12-22T03:42:50.796705+00:00",
+    "https://openai.com/index/voyager": "2026-12-22T03:42:50.796705+00:00",
+    "https://openai.com/index/gpt-ada-physics": "2026-12-22T03:42:50.796705+00:00",
+    "https://openai.com/index/next-generation-game-development": "2026-12-22T03:42:50.796705+00:00",
+    "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra": "2026-12-22T03:42:50.796705+00:00",
+    "https://openai.com/index/introducing-gpt-6-2-cyber": "2026-12-22T03:42:50.796705+00:00",
+    "https://openai.com/index/faster-inference-with-etched": "2026-12-22T03:42:50.796705+00:00",
+    "https://developers.openai.com/blog/webmcp-with-dots": "2026-12-22T03:42:50.796705+00:00",
+    "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer": "2026-12-22T03:42:50.796705+00:00",
+    "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs": "2026-12-22T03:42:50.796705+00:00",
+    "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1": "2026-12-22T03:42:50.796705+00:00",
+    "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium": "2026-12-22T03:42:50.796705+00:00",
+    "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production": "2026-12-22T03:42:50.796705+00:00",
+    "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research": "2026-12-22T03:42:50.796705+00:00",
+    "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model": "2026-12-22T03:42:50.796705+00:00",
+    "https://huggingface.co/blog/LiquidAI/lfm3-dflash2": "2026-12-22T03:42:50.796705+00:00",
+    "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck": "2026-12-22T03:42:50.796705+00:00"
   },
   "last_pulse": {
     "date": "2026-12-01",
@@ -4423,7 +4443,7 @@
       "summary": "OpenAI Skydive 的開源替代方案，支援語音控制的跨平台 AI 桌面 Agent"
     }
   },
-  "last_run_date": "2026-12-21",
+  "last_run_date": "2026-12-22",
   "github_shown": {
     "backnotprop/plannotator": "2026-11-23",
     "google-labs-code/stitch-skills": "2026-11-27",
