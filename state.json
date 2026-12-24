@@ -3690,7 +3690,26 @@
     "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research": "2026-12-22T03:42:50.796705+00:00",
     "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model": "2026-12-22T03:42:50.796705+00:00",
     "https://huggingface.co/blog/LiquidAI/lfm3-dflash2": "2026-12-22T03:42:50.796705+00:00",
-    "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck": "2026-12-22T03:42:50.796705+00:00"
+    "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck": "2026-12-22T03:42:50.796705+00:00",
+    "https://www.databricks.com/blog/mind-gap-between-rocket-ships-and-reality": "2026-12-24T03:02:09.140663+00:00",
+    "https://openai.com/index/animating-worlds": "2026-12-24T03:02:09.140663+00:00",
+    "https://openai.com/index/surprising-agent-behavior-in-eim1": "2026-12-24T03:02:09.140663+00:00",
+    "https://openai.com/index/chatgpt-financial-services-updates": "2026-12-24T03:02:09.140663+00:00",
+    "https://openai.com/index/openai-safety-cases-update": "2026-12-24T03:02:09.140663+00:00",
+    "https://openai.com/index/opening-an-openai-office-in-canada": "2026-12-24T03:02:09.140663+00:00",
+    "https://openai.com/index/global-post-election-report": "2026-12-24T03:02:09.140663+00:00",
+    "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures": "2026-12-24T03:02:09.140663+00:00",
+    "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping": "2026-12-24T03:02:09.140663+00:00",
+    "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents": "2026-12-24T03:02:09.140663+00:00",
+    "https://huggingface.co/blog/qwen4-harness-adapters": "2026-12-24T03:02:09.140663+00:00",
+    "https://huggingface.co/blog/allenai/molmo3-vllm": "2026-12-24T03:02:09.140663+00:00",
+    "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2": "2026-12-24T03:02:09.140663+00:00",
+    "https://thinkingmachines.ai/news/tinkerbench": "2026-12-24T03:02:09.140663+00:00",
+    "https://thinkingmachines.ai/news/inkling-interaction": "2026-12-24T03:02:09.140663+00:00",
+    "https://thinkingmachines.ai/news/zero-train-inference-mismatch": "2026-12-24T03:02:09.140663+00:00",
+    "https://www.thoughtworks.com/insights/blog/machine-learning-and-ai/everyone-has-ai-nobody-can-price-it": "2026-12-24T03:02:09.140663+00:00",
+    "https://www.thoughtworks.com/insights/blog/security/remediation-as-a-service-turning-security-findings-changes-teams-can-ship": "2026-12-24T03:02:09.140663+00:00",
+    "https://www.thoughtworks.com/insights/blog/technology-strategy/2026-holiday-reads": "2026-12-24T03:02:09.140663+00:00"
   },
   "last_pulse": {
     "date": "2026-12-01",
@@ -4443,7 +4462,7 @@
       "summary": "OpenAI Skydive 的開源替代方案，支援語音控制的跨平台 AI 桌面 Agent"
     }
   },
-  "last_run_date": "2026-12-22",
+  "last_run_date": "2026-12-24",
   "github_shown": {
     "backnotprop/plannotator": "2026-11-23",
     "google-labs-code/stitch-skills": "2026-11-27",
@@ -4585,6 +4604,27 @@
       "title": "raven-1: A Model for Evaluating Agent Trajectories",
       "featured": "2026-12-17",
       "headline": "LangChain 聯合創辦人 Ankush Gola 介紹專門評估 Agent 軌跡的模型 raven-1。"
+    },
+    "ZEheHVY89Iw": {
+      "video_id": "ZEheHVY89Iw",
+      "channel": "Dwarkesh Patel",
+      "title": "Are the big labs about to eat robotics? – Sergey Levine",
+      "featured": "2026-12-24",
+      "headline": "Dwarkesh Patel 專訪 Physical Intelligence 共同創辦人 Sergey Levine，深入探討大型實驗室是否將壟斷機器人產業。"
+    },
+    "RW2ExRs1U3o": {
+      "video_id": "RW2ExRs1U3o",
+      "channel": "No Priors",
+      "title": "A Conversation with Jensen Huang: Rebuilding Trust Through Action",
+      "featured": "2026-12-24",
+      "headline": "No Priors 專訪 NVIDIA 執行長 Jensen Huang，解析 AI 工業革命、供應鏈佈局與商業模式轉型。"
+    },
+    "e5QtW7PJ9cY": {
+      "video_id": "e5QtW7PJ9cY",
+      "channel": "LangChain",
+      "title": "What multiplayer AI agents actually look like",
+      "featured": "2026-12-24",
+      "headline": "Town 執行長 Jean-Denis Greze 拆解團隊型多 Agent 協作架構與商業化 ROI 計算。"
     }
   }
 }
