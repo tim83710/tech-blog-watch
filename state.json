@@ -3709,7 +3709,8 @@
     "https://thinkingmachines.ai/news/zero-train-inference-mismatch": "2026-12-24T03:02:09.140663+00:00",
     "https://www.thoughtworks.com/insights/blog/machine-learning-and-ai/everyone-has-ai-nobody-can-price-it": "2026-12-24T03:02:09.140663+00:00",
     "https://www.thoughtworks.com/insights/blog/security/remediation-as-a-service-turning-security-findings-changes-teams-can-ship": "2026-12-24T03:02:09.140663+00:00",
-    "https://www.thoughtworks.com/insights/blog/technology-strategy/2026-holiday-reads": "2026-12-24T03:02:09.140663+00:00"
+    "https://www.thoughtworks.com/insights/blog/technology-strategy/2026-holiday-reads": "2026-12-24T03:02:09.140663+00:00",
+    "https://www.thoughtworks.com/insights/blog/machine-learning-and-ai/expedition-debrief-anthropic-partner-basecamp": "2026-12-25T02:39:31.351904+00:00"
   },
   "last_pulse": {
     "date": "2026-12-01",
@@ -4460,17 +4461,33 @@
       "repo": "saadkamal/opensky",
       "last_featured": "2026-12-21",
       "summary": "OpenAI Skydive 的開源替代方案，支援語音控制的跨平台 AI 桌面 Agent"
+    },
+    "deepseek-ai/3fs": {
+      "repo": "deepseek-ai/3fs",
+      "last_featured": "2026-12-25",
+      "summary": "DeepSeek 開源的高效能分散式檔案系統，專為 AI 大規模訓練與推理工作負載設計。"
+    },
+    "anomalyco/blood": {
+      "repo": "anomalyco/blood",
+      "last_featured": "2026-12-25",
+      "summary": "主打極速編譯與高度可測試性的全新系統級程式語言，可編譯至原生碼與 WebAssembly。"
+    },
+    "fastrepl/anarlog": {
+      "repo": "fastrepl/anarlog",
+      "last_featured": "2026-12-25",
+      "summary": "主打 Local-first 與隱私優先的開源 AI 會議筆記軟體，為 Granola 的開源替代方案。"
+    },
+    "kalil0321/reverse-api-engineer": {
+      "repo": "kalil0321/reverse-api-engineer",
+      "last_featured": "2026-12-25",
+      "summary": "將任意網站的網路流量逆向工程轉換為強型別 API 客戶端程式碼的 AI 工具。"
     }
   },
-  "last_run_date": "2026-12-24",
+  "last_run_date": "2026-12-25",
   "github_shown": {
-    "backnotprop/plannotator": "2026-11-23",
     "google-labs-code/stitch-skills": "2026-11-27",
     "alibaba/open-code-review": "2026-11-27",
     "mvanhorn/last30days-skill": "2026-11-27",
-    "shinmegamiboson/lookatmyquant": "2026-11-23",
-    "openssl/openssl": "2026-11-23",
-    "tristanbuckmaster/navier-stokes": "2026-11-23",
     "afk-surf/xnulinux": "2026-11-25",
     "glushchenko/fsnotes": "2026-11-25",
     "zed-industries/gpui": "2026-11-25",
@@ -4511,7 +4528,13 @@
     "shanraisshan/claude-code-best-practice": "2026-12-21",
     "twobirdsfly/hentai-park": "2026-12-21",
     "ray-lea/argus": "2026-12-21",
-    "leonxlnx/cinetic": "2026-12-21"
+    "leonxlnx/cinetic": "2026-12-21",
+    "deepseek-ai/3fs": "2026-12-25",
+    "anomalyco/blood": "2026-12-25",
+    "minimaxir/hacker-news-undocumented": "2026-12-25",
+    "fastrepl/anarlog": "2026-12-25",
+    "kalil0321/reverse-api-engineer": "2026-12-25",
+    "google-gemini/gemini-skills": "2026-12-25"
   },
   "youtube_seen": {
     "qhIabMKHJlA": {
