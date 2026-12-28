@@ -3710,7 +3710,8 @@
     "https://www.thoughtworks.com/insights/blog/machine-learning-and-ai/everyone-has-ai-nobody-can-price-it": "2026-12-24T03:02:09.140663+00:00",
     "https://www.thoughtworks.com/insights/blog/security/remediation-as-a-service-turning-security-findings-changes-teams-can-ship": "2026-12-24T03:02:09.140663+00:00",
     "https://www.thoughtworks.com/insights/blog/technology-strategy/2026-holiday-reads": "2026-12-24T03:02:09.140663+00:00",
-    "https://www.thoughtworks.com/insights/blog/machine-learning-and-ai/expedition-debrief-anthropic-partner-basecamp": "2026-12-25T02:39:31.351904+00:00"
+    "https://www.thoughtworks.com/insights/blog/machine-learning-and-ai/expedition-debrief-anthropic-partner-basecamp": "2026-12-25T02:39:31.351904+00:00",
+    "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini": "2026-12-28T02:15:04.405999+00:00"
   },
   "last_pulse": {
     "date": "2026-12-01",
@@ -4149,8 +4150,8 @@
     },
     "openai/codex": {
       "repo": "openai/codex",
-      "last_featured": "2026-10-16",
-      "summary": "OpenAI 推出的本地 AI 編程 Agent CLI，能直接於終端機與 IDE 中執行程式碼開發任務。"
+      "last_featured": "2026-12-28",
+      "summary": "OpenAI 本地編程 Agent CLI 更新推出推理強度設定與 MCP 任務追蹤"
     },
     "morluto/rea": {
       "repo": "morluto/rea",
@@ -4481,19 +4482,25 @@
       "repo": "kalil0321/reverse-api-engineer",
       "last_featured": "2026-12-25",
       "summary": "將任意網站的網路流量逆向工程轉換為強型別 API 客戶端程式碼的 AI 工具。"
+    },
+    "erfanzar/inferrex": {
+      "repo": "erfanzar/inferrex",
+      "last_featured": "2026-12-28",
+      "summary": "專為 Apple Silicon 打造的原生 Rust 與 Metal LLM 推理引擎"
+    },
+    "openhackai/openhack": {
+      "repo": "openhackai/OpenHack",
+      "last_featured": "2026-12-28",
+      "summary": "可在本地執行的 AI 自動化安全掃描與滲透測試工具"
+    },
+    "google/gnm": {
+      "repo": "google/GNM",
+      "last_featured": "2026-12-28",
+      "summary": "Google 開源的 3D 人體與頭部參數化統計模型與感知框架"
     }
   },
-  "last_run_date": "2026-12-26",
+  "last_run_date": "2026-12-28",
   "github_shown": {
-    "google-labs-code/stitch-skills": "2026-11-27",
-    "alibaba/open-code-review": "2026-11-27",
-    "mvanhorn/last30days-skill": "2026-11-27",
-    "afk-surf/xnulinux": "2026-11-25",
-    "glushchenko/fsnotes": "2026-11-25",
-    "zed-industries/gpui": "2026-11-25",
-    "lsernau/grh-lean": "2026-11-27",
-    "google-research/google-research": "2026-11-27",
-    "n8n-io/nod": "2026-11-27",
     "p-e-w/heretic": "2026-11-30",
     "google-antigravity/antigravity-cli": "2026-11-30",
     "intel/intel-one-mono": "2026-11-30",
@@ -4528,13 +4535,20 @@
     "shanraisshan/claude-code-best-practice": "2026-12-21",
     "twobirdsfly/hentai-park": "2026-12-21",
     "ray-lea/argus": "2026-12-21",
-    "leonxlnx/cinetic": "2026-12-21",
+    "leonxlnx/cinetic": "2026-12-28",
     "deepseek-ai/3fs": "2026-12-25",
     "anomalyco/blood": "2026-12-25",
     "minimaxir/hacker-news-undocumented": "2026-12-25",
     "fastrepl/anarlog": "2026-12-25",
     "kalil0321/reverse-api-engineer": "2026-12-25",
-    "google-gemini/gemini-skills": "2026-12-25"
+    "google-gemini/gemini-skills": "2026-12-25",
+    "openai/codex": "2026-12-28",
+    "utmapp/utm": "2026-12-28",
+    "erfanzar/inferrex": "2026-12-28",
+    "1c3d1v3r/c-portify": "2026-12-28",
+    "google/gnm": "2026-12-28",
+    "openhackai/openhack": "2026-12-28",
+    "thysrael/horizon": "2026-12-28"
   },
   "youtube_seen": {
     "qhIabMKHJlA": {
